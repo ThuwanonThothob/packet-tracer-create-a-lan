@@ -31,7 +31,6 @@ All links use copper straight-through cables.
 | Manager PC | F0 | Switch | F0/2 |
 | Printer | F0 | Switch | F0/24 |
 
-![Topology](screenshots/01-topology.png)
 
 ---
 
@@ -63,7 +62,6 @@ All links use copper straight-through cables.
 |---|---|
 | If the IP address works but the URL does not, what is the likely cause? | A **DNS** problem. Name resolution is failing, while basic connectivity is fine |
 
-![Connectivity test](screenshots/02-connectivity.png)
 
 ### Part 4: Networking commands
 
@@ -71,7 +69,6 @@ All links use copper straight-through cables.
 - `ipconfig /all` adds extra details such as the **MAC (physical) address**, whether DHCP is enabled, the DHCP server address, and the DNS server.
 - `tracert www.cisco.pt` uses ICMP to list each router along the path. Each hop is identified by the IP address of the router interface that replied.
 
-![tracert output](screenshots/03-tracert.png)
 
 ---
 
@@ -108,17 +105,6 @@ The Packet Tracer assessment checks:
 
 The biggest facilities challenge in setting up a new office network is physical planning: cable runs, power outlets, a suitable space for network equipment with cooling and security, and getting the ISP connection delivered to the building on time.
 
-## Files
-
-```
-.
-├── README.md
-├── create-a-lan.pka    # Packet Tracer activity file
-└── screenshots/
-    ├── 01-topology.png
-    ├── 02-connectivity.png
-    └── 03-tracert.png
-```
 
 ## Source
 
